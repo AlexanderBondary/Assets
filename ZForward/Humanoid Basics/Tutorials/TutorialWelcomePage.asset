@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0885f594ab85594caa28e1a96cbe0d8, type: 3}
+  m_Name: TutorialWelcomePage
+  m_EditorClassIdentifier: 
+  Modified:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Image: {fileID: 2800000, guid: 03c03036dc65f5f4fa9278cb50337732, type: 3}
+  m_WindowTitle:
+    m_Untranslated: Welcome to Humanoid Basics!
+  m_Title:
+    m_Untranslated: Welcome to Humanoid Basics!
+  m_Description:
+    m_Untranslated: 'Thanks for choosing <b>Humanoid Basics</b> for your <b>Third
+      Person Controller</b>!
+
+
+      Humanoid Basics is a small framework that allows
+      you to create a third person controller very fast so you can save time and
+      focus on your gameplay mechanics, models etc.
+
+
+      <a href="http://markmozza.com/humanoid-basics/docs/">Explore
+      the Documentation</a> to get the full picture and learn all about its components.
+
+
+      You
+      can find other useful links in the dedicated window (<b>Tutorials</b> > <b>Show
+      Tutorials</b>).'
+  m_Buttons:
+  - Text:
+      m_Untranslated: Close
+    Tooltip:
+      m_Untranslated: Closes the panel
+    OnClick:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 11400000}
+          m_TargetAssemblyTypeName: Unity.Tutorials.Core.Editor.TutorialWelcomePage,
+            Unity.Tutorials.Core.Editor
+          m_MethodName: CloseCurrentModalDialog
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 1

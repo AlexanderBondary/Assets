@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f107dc6d4c984c45bdafd3bb15f98f0, type: 3}
+  m_Name: TutorialMain
+  m_EditorClassIdentifier: 
+  TutorialTitle:
+    m_Untranslated: The "Humanoid Basics" Basics
+  m_ProgressTrackingEnabled: 1
+  m_LessonId: 8ba4b626-807b-4b79-b817-e5908e03108f
+  m_Version: 0
+  m_SceneManagementBehavior: 0
+  m_Scenes:
+  - {fileID: 102900000, guid: e07f7f3cae76fb048a21d4b7408e1940, type: 3}
+  m_DefaultSceneCameraSettings:
+    m_CameraMode: 1
+    m_FocusMode: 0
+    m_Orthographic: 0
+    m_Size: 1.6034145
+    m_Pivot: {x: 1.3745146, y: 6.1989126, z: -8.513647}
+    m_Rotation: {x: -0.025550043, y: 0.50521326, z: -0.015737109, w: -0.8626026}
+    m_FrameObject:
+      m_SceneGuid: 
+      m_GameObjectGuid: 
+      m_SerializedComponentType:
+        m_TypeName: 
+      m_ComponentIndex: 0
+      m_AssetObject: {fileID: 0}
+      m_Prefab: {fileID: 0}
+    m_Enabled: 1
+  m_WindowLayout: {fileID: 102900000, guid: c9270885df819a56c8974b718970f842, type: 3}
+  m_Pages:
+    m_Items:
+    - {fileID: 11400000, guid: 55c8b75c414120eb4919382b320f21dc, type: 2}
+    - {fileID: 11400000, guid: c6a1ed8ef7fd28d8d863bc0e484ae380, type: 2}
+    - {fileID: 11400000, guid: e27de72e4e72a3893802433d8015aca7, type: 2}
+  Modified:
+    m_PersistentCalls:
+      m_Calls: []
+  Initiated:
+    m_PersistentCalls:
+      m_Calls: []
+  PageInitiated:
+    m_PersistentCalls:
+      m_Calls: []
+  GoingBack:
+    m_PersistentCalls:
+      m_Calls: []
+  Completed:
+    m_PersistentCalls:
+      m_Calls: []
+  Quit:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Scene: {fileID: 0}
+  m_TutorialTitle: 
